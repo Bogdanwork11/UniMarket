@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+
+# Visual Studio мусор
+.vs/
+*.sln
+*.user
+
+# Переменные окружения
+.env
+
+# База данных
+*.db
+*.sqlite3
