@@ -1,6 +1,6 @@
 from fastapi import APIRouter 
 from datetime import datetime 
-from src.config import settings 
+from app.config import settings
 
 router = APIRouter( 
     prefix="/system", 

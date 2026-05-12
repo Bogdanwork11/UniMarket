@@ -1,8 +1,8 @@
 from fastapi import APIRouter, HTTPException 
 from typing import Optional
-
+from app.config import settings
 # Обновленные импорты
-from src.schemas.demo import (  
+from app.schemas.demo import (  
     ItemCreate,  
     ItemResponse, 
     UserCreate, 
